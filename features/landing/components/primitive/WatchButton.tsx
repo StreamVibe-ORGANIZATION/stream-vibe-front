@@ -1,0 +1,24 @@
+import Image from "next/image";
+
+const WatchButton = () => {
+  return (
+    <button
+      type="button"
+      className="flex items-center justify-center gap-1 rounded-lg bg-[#E50000] px-6 py-3.5 2xl:py-4.5"
+    >
+      <Image
+        src="/images/landing/btn-icon.svg"
+        alt=""
+        width={24}
+        height={24}
+        className="size-6 2xl:size-7"
+      />
+
+      <span className="whitespace-nowrap text-sm font-semibold leading-normal text-white 2xl:text-lg">
+        Start Watching Now
+      </span>
+    </button>
+  );
+};
+
+export default WatchButton;
