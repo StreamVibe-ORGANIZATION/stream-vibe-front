@@ -1,3 +1,9 @@
+import CategoriesSection from "@/features/landing/components/composite/CategoriesSection";
+
 export default function Home() {
-  return <div>StreamVibe</div>;
+  return (
+    <main>
+      <CategoriesSection />
+    </main>
+  );
 }
