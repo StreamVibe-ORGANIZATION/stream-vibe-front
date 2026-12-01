@@ -4,7 +4,7 @@ import { categories } from "../../constants/categories";
 
 const CategoriesSection = () => {
   return (
-    <section className="mx-auto w-full px-4 xl:max-w-[1279px] xl:px-0 2xl:max-w-[1597px]">
+    <section className="mx-auto w-full px-4 xl:px-20 2xl:px-40 max-w-480">
       <div className="xl:flex xl:items-center xl:justify-between xl:gap-20 2xl:gap-25">
         <div className="flex flex-col gap-2 xl:max-w-248.5 xl:gap-2.5 2xl:max-w-310 2xl:gap-3.5">
           <h2 className="text-2xl font-bold leading-normal text-white xl:text-[28px] 2xl:text-[38px]">

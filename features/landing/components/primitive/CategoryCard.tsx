@@ -3,8 +3,8 @@ import type { Category } from "../../constants/categories";
 
 const CategoryCard = ({ name, images }: Category) => {
   return (
-    <div className="w-[178.4px] shrink-0 overflow-hidden rounded-[10px] bg-[#1A1A1A] p-5 ring-1 ring-inset ring-[#262626] xl:w-[239.8px] xl:p-6 2xl:w-[295.4px] 2xl:rounded-xl 2xl:p-7.5">
-      <div className="relative grid h-35 grid-cols-2 grid-rows-2 gap-1.25 xl:h-52.5 2xl:h-63">
+    <div className="w-[178.4px] shrink-0 overflow-hidden rounded-[10px] bg-[#1A1A1A] p-5 ring-1 ring-inset ring-[#262626] xl:w-0 xl:flex-1 xl:min-w-0 xl:p-6 2xl:rounded-xl 2xl:p-7.5">
+      <div className="relative grid h-35 grid-cols-2 grid-rows-2 gap-1.25 xl:h-auto xl:aspect-[191.8/210] 2xl:aspect-[235.4/252]">
         {images.map((image) => (
           <Image
             key={image}
