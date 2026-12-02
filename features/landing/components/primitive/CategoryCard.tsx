@@ -1,9 +1,13 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { Category } from "../../constants/categories";
 
-const CategoryCard = ({ name, images }: Category) => {
+const CategoryCard = ({ name, images, slug }: Category) => {
   return (
-    <div className="w-[178.4px] shrink-0 overflow-hidden rounded-[10px] bg-[#1A1A1A] p-5 ring-1 ring-inset ring-[#262626] xl:w-0 xl:flex-1 xl:min-w-0 xl:p-6 2xl:rounded-xl 2xl:p-7.5">
+    <Link
+      href={`/movies-shows/${slug}`}
+      className="group w-[178.4px] shrink-0 overflow-hidden rounded-[10px] bg-[#1A1A1A] p-5 ring-1 ring-inset ring-[#262626] transition-colors duration-300 hover:ring-[#E50000] xl:w-[calc((100%-60px)/4)] xl:p-6 2xl:w-[calc((100%-90px)/4)] 2xl:rounded-xl 2xl:p-7.5"
+    >
       <div className="relative grid h-35 grid-cols-2 grid-rows-2 gap-1.25 xl:h-auto xl:aspect-[191.8/210] 2xl:aspect-[235.4/252]">
         {images.map((image) => (
           <Image
@@ -20,7 +24,7 @@ const CategoryCard = ({ name, images }: Category) => {
       </div>
 
       <div className="flex h-5.25 items-center justify-between xl:h-6 2xl:h-7.5">
-        <h3 className="text-sm font-semibold leading-normal text-white xl:text-base 2xl:text-lg">
+        <h3 className="text-sm font-semibold leading-normal text-white transition-colors duration-300 group-hover:text-[#E50000] xl:text-base 2xl:text-lg">
           {name}
         </h3>
 
@@ -34,7 +38,7 @@ const CategoryCard = ({ name, images }: Category) => {
           />
         </div>
       </div>
-    </div>
+    </Link>
   );
 };
 
