@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const WatchButton = () => {
   return (
@@ -14,9 +15,11 @@ const WatchButton = () => {
         className="size-6 2xl:size-7"
       />
 
-      <span className="whitespace-nowrap text-sm font-semibold leading-normal text-white 2xl:text-lg">
-        Start Watching Now
-      </span>
+      <Link href="/movies-shows">
+        <span className="whitespace-nowrap text-sm font-semibold leading-normal text-white 2xl:text-lg">
+          Start Watching Now
+        </span>
+      </Link>
     </button>
   );
 };
