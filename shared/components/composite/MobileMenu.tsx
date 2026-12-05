@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { navigation } from "../../constants/navigation";
+
 interface MobileMenuProps {
   onClose: () => void;
 }
