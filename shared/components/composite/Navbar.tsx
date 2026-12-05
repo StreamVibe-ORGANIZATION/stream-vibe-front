@@ -1,15 +1,16 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
 import { navigation } from "../../constants/navigation";
 
 const Navbar = () => {
   const pathname = usePathname();
+  const t = useTranslations("Navigation");
 
   return (
     <nav
-      aria-label="Main navigation"
+      aria-label={t("mainNavigation")}
       className="hidden shrink-0 items-center rounded-[10px] bg-[#0F0F0F] p-2 ring-3 ring-inset ring-[#1F1F1F] lg:flex min-[1920px]:rounded-xl min-[1920px]:p-2.5 min-[1920px]:ring-4"
     >
       <ul className="flex items-center gap-1 min-[1920px]:gap-2">
@@ -24,7 +25,7 @@ const Navbar = () => {
                   : "text-[#BFBFBF] hover:bg-[#1A1A1A] hover:text-white"
               }`}
             >
-              {item.name}
+              {t(item.name)}
             </Link>
           </li>
         ))}

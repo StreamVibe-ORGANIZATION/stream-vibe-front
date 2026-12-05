@@ -1,0 +1,97 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "moviesShows": "Movies & Shows",
+    "support": "Support",
+    "subscriptions": "Subscriptions",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Search": {
+    "label": "Search",
+    "title": "Search movies and shows",
+    "placeholder": "Search movies & shows...",
+    "submit": "Submit search",
+    "close": "Close search"
+  },
+  "Notifications": {
+    "title": "Notifications",
+    "close": "Close notifications",
+    "emptyTitle": "No new notifications",
+    "emptyDescription": "You're all caught up. New notifications will appear here."
+  },
+
+  "Hero": {
+    "title": "The Best Streaming Experience",
+    "description": "StreamVibe is the best streaming experience for watching your favorite movies and shows on demand, anytime, anywhere.",
+    "extendedDescription": "With StreamVibe, you can enjoy a wide variety of content, including the latest blockbusters, classic movies, popular TV shows, and more. You can also create your own watchlists, so you can easily find the content you want to watch.",
+    "watchButton": "Start Watching Now"
+  },
+
+  "Categories": {
+    "title": "Explore our wide variety of categories",
+    "description": "Whether you're looking for a comedy to make you laugh, a drama to make you think, or a documentary to learn something new",
+    "action": "Action",
+    "adventure": "Adventure",
+    "comedy": "Comedy",
+    "drama": "Drama",
+    "horror": "Horror",
+    "previous": "Previous categories",
+    "next": "Next categories",
+    "scrollPosition": "Scroll to position {position}"
+  },
+  "Pricing": {
+    "title": "Choose the plan that's right for you",
+    "description": "Join StreamVibe and select from our flexible subscription options tailored to suit your viewing preferences. Get ready for non-stop entertainment!",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "month": "month",
+    "year": "year",
+    "startFreeTrial": "Start Free Trial",
+    "choosePlan": "Choose Plan",
+    "plans": {
+      "basic": {
+        "name": "Basic Plan",
+        "description": "Enjoy an extensive library of movies and shows, featuring a range of content, including recently released titles."
+      },
+      "standard": {
+        "name": "Standard Plan",
+        "description": "Access to a wider selection of movies and shows, including most new releases and exclusive content."
+      },
+      "premium": {
+        "name": "Premium Plan",
+        "description": "Access to a widest selection of movies and shows, including all new releases and Offline Viewing."
+      }
+    }
+  },
+  "FreeTrial": {
+    "title": "Start your free trial today!",
+    "description": "This is a clear and concise call to action that encourages users to sign up for a free trial of StreamVibe.",
+    "button": "Start a Free Trial"
+  },
+  "Footer": {
+    "home": "Home",
+    "categories": "Categories",
+    "devices": "Devices",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "movies": "Movies",
+    "shows": "Shows",
+    "genres": "Genres",
+    "trending": "Trending",
+    "newRelease": "New Release",
+    "popular": "Popular",
+    "support": "Support",
+    "contactUs": "Contact Us",
+    "subscription": "Subscription",
+    "plans": "Plans",
+    "features": "Features",
+    "connectWithUs": "Connect With Us",
+    "copyright": "©2023 streamvib, All Rights Reserved",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy"
+  }
+}

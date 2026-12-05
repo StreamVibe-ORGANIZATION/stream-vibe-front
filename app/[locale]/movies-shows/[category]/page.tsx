@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { categories } from "@/features/landing/constants/categories";
-import CategoryContent from "../../../features/movies-shows/components/composite/CategoryCountent";
+import CategoryContent from "../../../../features/movies-shows/components/composite/CategoryCountent";
 
 interface CategoryPageProps {
   params: Promise<{

@@ -1,9 +1,13 @@
+import { useTranslations } from "next-intl";
+
 interface BillingToggleProps {
   billing: "monthly" | "yearly";
   onChange: (billing: "monthly" | "yearly") => void;
 }
 
 const BillingToggle = ({ billing, onChange }: BillingToggleProps) => {
+  const t = useTranslations("Pricing");
+
   return (
     <div className="flex h-15.25 w-47.5 shrink-0 items-center rounded-lg bg-[#0F0F0F] p-2 ring-1 ring-inset ring-[#262626] min-[1920px]:h-18.75 min-[1920px]:w-59.25 min-[1920px]:rounded-[10px] min-[1920px]:p-2.5">
       <button
@@ -16,7 +20,7 @@ const BillingToggle = ({ billing, onChange }: BillingToggleProps) => {
             : "w-20 rounded-full text-[#999999] hover:text-white min-[1920px]:w-24.75"
         }`}
       >
-        Monthly
+        {t("monthly")}
       </button>
 
       <button
@@ -29,7 +33,7 @@ const BillingToggle = ({ billing, onChange }: BillingToggleProps) => {
             : "w-20 rounded-full text-[#999999] hover:text-white min-[1920px]:w-24.75"
         }`}
       >
-        Yearly
+        {t("yearly")}
       </button>
     </div>
   );
