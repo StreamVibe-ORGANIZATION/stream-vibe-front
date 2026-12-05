@@ -12,21 +12,19 @@ const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="relative z-50 h-25.5 w-full bg-transparent px-4 pt-10 pb-3.5 lg:h-24.5 lg:px-20 lg:py-6 2xl:h-30 2xl:px-40.5 2xl:py-7.5">
-      <div className="flex items-center justify-between lg:relative lg:h-full">
-        <Link href="/">
+    <header className="relative z-50 mx-auto h-25.5 w-full max-w-480 bg-transparent px-4 pt-10 pb-3.5 sm:px-6 md:px-8 lg:h-24.5 lg:px-10 lg:py-6 xl:px-20 min-[1920px]:h-30 min-[1920px]:px-40.5 min-[1920px]:py-7.5">
+      <div className="flex items-center justify-between gap-4 lg:h-full">
+        <Link href="/" className="shrink-0">
           <Image
             src="/images/shared/logo.svg"
             alt="StreamVibe"
             width={199}
             height={60}
-            className="h-8.75 w-[116.08px] lg:h-12.5 lg:w-[165.83px] 2xl:h-15 2xl:w-49.75"
+            className="h-auto w-[116.08px] md:w-35 lg:w-[165.83px] min-[1920px]:w-49.75"
           />
         </Link>
 
-        <div className="hidden lg:absolute lg:left-1/2 lg:flex lg:-translate-x-1/2">
-          <Navbar />
-        </div>
+        <Navbar />
 
         <HeaderActions />
 
