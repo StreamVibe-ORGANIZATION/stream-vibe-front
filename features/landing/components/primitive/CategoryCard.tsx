@@ -1,8 +1,11 @@
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
 import type { Category } from "../../constants/categories";
 
-const CategoryCard = ({ name, images, slug }: Category) => {
+const CategoryCard = ({ images, slug }: Category) => {
+  const t = useTranslations("Categories");
+
   return (
     <Link
       href={`/movies-shows/${slug}`}
@@ -13,7 +16,7 @@ const CategoryCard = ({ name, images, slug }: Category) => {
           <Image
             key={image}
             src={`/images/landing/categories/${image}`}
-            alt={name}
+            alt=""
             width={115}
             height={124}
             className="h-full min-h-0 w-full rounded-md object-cover min-[1920px]:rounded-[10px]"
@@ -24,8 +27,8 @@ const CategoryCard = ({ name, images, slug }: Category) => {
       </div>
 
       <div className="flex min-h-5.25 items-center justify-between gap-1 xl:min-h-6 min-[1920px]:min-h-7.5">
-        <h3 className="text-sm font-semibold leading-normal text-white transition-colors duration-300 group-hover:text-[#E50000] xl:text-base min-[1920px]:text-lg">
-          {name}
+        <h3 className="min-w-0 wrap-anywhere text-xs font-semibold leading-normal text-white transition-colors duration-300 group-hover:text-[#E50000] sm:text-sm xl:text-base min-[1920px]:text-lg">
+          {t(slug)}
         </h3>
 
         <div className="flex size-5 shrink-0 items-center justify-center xl:size-6 min-[1920px]:size-7.5">

@@ -1,11 +1,14 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 import { plans } from "../../constants/plans";
 import PlanCard from "../primitive/PlanCard";
 import BillingToggle from "../primitive/BillingToggle";
 
 const PricingSection = () => {
+  const t = useTranslations("Pricing");
+
   const [billing, setBilling] = useState<"monthly" | "yearly">("monthly");
 
   return (
@@ -13,14 +16,12 @@ const PricingSection = () => {
       <div className="flex flex-col gap-10 md:gap-12 xl:gap-15 min-[1920px]:gap-20">
         <div className="flex flex-col gap-7.5 lg:flex-row lg:items-end lg:justify-between lg:gap-10 xl:gap-20 min-[1920px]:gap-25">
           <div className="flex min-w-0 flex-1 flex-col gap-2.5 min-[1920px]:gap-3.5">
-            <h2 className="text-2xl font-bold leading-normal text-white md:text-[26px] xl:text-[28px] min-[1920px]:text-[38px]">
-              Choose the plan that&apos;s right for you
+            <h2 className="text-xl font-bold leading-normal text-white min-[375px]:text-2xl md:text-[26px] xl:text-[28px] min-[1920px]:text-[38px]">
+              {t("title")}
             </h2>
 
             <p className="text-sm font-normal leading-normal text-[#999999] md:text-base min-[1920px]:text-lg">
-              Join StreamVibe and select from our flexible subscription options
-              tailored to suit your viewing preferences. Get ready for non-stop
-              entertainment!
+              {t("description")}
             </p>
           </div>
 

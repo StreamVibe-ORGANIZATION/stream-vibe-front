@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 
 interface CategoryNavigationProps {
   onPrevious: () => void;
@@ -17,13 +18,15 @@ const CategoryNavigation = ({
   activeIndex,
   onIndicatorClick,
 }: CategoryNavigationProps) => {
+  const t = useTranslations("Categories");
+
   return (
     <div className="hidden shrink-0 items-center gap-2 rounded-[10px] border border-[#1F1F1F] bg-[#0F0F0F] p-2 lg:flex xl:gap-3 xl:p-3 min-[1920px]:gap-4 min-[1920px]:rounded-xl min-[1920px]:p-4">
       <button
         type="button"
         onClick={onPrevious}
         disabled={isAtStart}
-        aria-label="Previous categories"
+        aria-label={t("previous")}
         className="flex size-10 cursor-pointer items-center justify-center rounded-md border border-[#1F1F1F] bg-[#1A1A1A] transition-all duration-300 ease-in-out enabled:hover:border-[#E50000] enabled:hover:bg-[#E50000] enabled:active:scale-95 disabled:cursor-not-allowed disabled:opacity-40 xl:size-11 min-[1920px]:size-14 min-[1920px]:rounded-lg"
       >
         <Image
@@ -42,7 +45,9 @@ const CategoryNavigation = ({
             type="button"
             onClick={() => onIndicatorClick(index)}
             disabled={isAtStart && isAtEnd}
-            aria-label={`Scroll to position ${index + 1}`}
+            aria-label={t("scrollPosition", {
+              position: index + 1,
+            })}
             aria-current={activeIndex === index ? "true" : undefined}
             className={`cursor-pointer rounded-full transition-all duration-300 ease-in-out disabled:cursor-default ${
               activeIndex === index
@@ -57,7 +62,7 @@ const CategoryNavigation = ({
         type="button"
         onClick={onNext}
         disabled={isAtEnd}
-        aria-label="Next categories"
+        aria-label={t("next")}
         className="flex size-10 cursor-pointer items-center justify-center rounded-md border border-[#1F1F1F] bg-[#1A1A1A] transition-all duration-300 ease-in-out enabled:hover:border-[#E50000] enabled:hover:bg-[#E50000] enabled:active:scale-95 disabled:cursor-not-allowed disabled:opacity-40 xl:size-11 min-[1920px]:size-14 min-[1920px]:rounded-lg"
       >
         <Image

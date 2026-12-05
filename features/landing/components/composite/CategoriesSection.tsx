@@ -1,11 +1,13 @@
 "use client";
 
 import { useRef, useState, useEffect } from "react";
+import { useTranslations } from "next-intl";
 import CategoryCard from "../primitive/CategoryCard";
 import CategoryNavigation from "../primitive/CategoryNavigation";
 import { categories } from "../../constants/categories";
 
 const CategoriesSection = () => {
+  const t = useTranslations("Categories");
   const scrollRef = useRef<HTMLDivElement>(null);
 
   const [isAtStart, setIsAtStart] = useState(true);
@@ -81,13 +83,12 @@ const CategoriesSection = () => {
     <section className="mx-auto mt-25 w-full max-w-480 px-4 sm:px-6 md:mt-28 md:px-8 lg:mt-30 lg:px-10 xl:mt-37.5 xl:px-20 min-[1920px]:mt-50 min-[1920px]:px-40.5">
       <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10 xl:gap-20 min-[1920px]:gap-25">
         <div className="flex min-w-0 flex-col gap-2 md:gap-2.5 xl:max-w-248.5 min-[1920px]:max-w-310 min-[1920px]:gap-3.5">
-          <h2 className="text-2xl font-bold leading-normal text-white md:text-[26px] xl:text-[28px] min-[1920px]:text-[38px]">
-            Explore our wide variety of categories
+          <h2 className="text-xl font-bold leading-normal text-white min-[375px]:text-2xl md:text-[26px] xl:text-[28px] min-[1920px]:text-[38px]">
+            {t("title")}
           </h2>
 
           <p className="text-sm font-normal leading-normal text-[#999999] md:text-base min-[1920px]:text-lg">
-            Whether you&apos;re looking for a comedy to make you laugh, a drama
-            to make you think, or a documentary to learn something new
+            {t("description")}
           </p>
         </div>
 

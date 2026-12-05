@@ -1,7 +1,10 @@
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
 
 const WatchButton = () => {
+  const t = useTranslations("Hero");
+
   return (
     <Link
       href="/movies-shows"
@@ -16,7 +19,7 @@ const WatchButton = () => {
       />
 
       <span className="whitespace-nowrap text-sm font-semibold leading-normal text-white min-[1920px]:text-lg">
-        Start Watching Now
+        {t("watchButton")}
       </span>
     </Link>
   );

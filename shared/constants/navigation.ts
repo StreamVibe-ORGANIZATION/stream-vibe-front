@@ -7,22 +7,22 @@ interface NavigationItem {
 export const navigation: NavigationItem[] = [
   {
     id: 1,
-    name: "Home",
+    name: "home",
     href: "/",
   },
   {
     id: 2,
-    name: "Movies & Shows",
+    name: "moviesShows",
     href: "/movies-shows",
   },
   {
     id: 3,
-    name: "Support",
+    name: "support",
     href: "/support",
   },
   {
     id: 4,
-    name: "Subscriptions",
+    name: "subscriptions",
     href: "/subscriptions",
   },
 ];

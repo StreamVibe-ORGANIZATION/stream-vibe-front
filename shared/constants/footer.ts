@@ -10,41 +10,41 @@ export interface FooterGroup {
 
 export const footerGroups: FooterGroup[] = [
   {
-    title: "Home",
+    title: "home",
     links: [
-      { label: "Categories", href: "/#categories" },
-      { label: "Devices", href: "/#devices" },
-      { label: "Pricing", href: "/#pricing" },
-      { label: "FAQ", href: "/#faq" },
+      { label: "categories", href: "/#categories" },
+      { label: "devices", href: "/#devices" },
+      { label: "pricing", href: "/#pricing" },
+      { label: "faq", href: "/#faq" },
     ],
   },
   {
-    title: "Movies",
+    title: "movies",
     links: [
-      { label: "Genres", href: "/movies-shows#genres" },
-      { label: "Trending", href: "/movies-shows#trending" },
-      { label: "New Release", href: "/movies-shows#new-release" },
-      { label: "Popular", href: "/movies-shows#popular" },
+      { label: "genres", href: "/movies-shows#genres" },
+      { label: "trending", href: "/movies-shows#trending" },
+      { label: "newRelease", href: "/movies-shows#new-release" },
+      { label: "popular", href: "/movies-shows#popular" },
     ],
   },
   {
-    title: "Shows",
+    title: "shows",
     links: [
-      { label: "Genres", href: "/movies-shows#shows-genres" },
-      { label: "Trending", href: "/movies-shows#shows-trending" },
-      { label: "New Release", href: "/movies-shows#shows-new-release" },
-      { label: "Popular", href: "/movies-shows#shows-popular" },
+      { label: "genres", href: "/movies-shows#shows-genres" },
+      { label: "trending", href: "/movies-shows#shows-trending" },
+      { label: "newRelease", href: "/movies-shows#shows-new-release" },
+      { label: "popular", href: "/movies-shows#shows-popular" },
     ],
   },
   {
-    title: "Support",
-    links: [{ label: "Contact Us", href: "/support" }],
+    title: "support",
+    links: [{ label: "contactUs", href: "/support" }],
   },
   {
-    title: "Subscription",
+    title: "subscription",
     links: [
-      { label: "Plans", href: "/subscriptions#plans" },
-      { label: "Features", href: "/subscriptions#features" },
+      { label: "plans", href: "/subscriptions#plans" },
+      { label: "features", href: "/subscriptions#features" },
     ],
   },
 ];
