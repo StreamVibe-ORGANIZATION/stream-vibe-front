@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Manrope } from "next/font/google";
 import "./globals.css";
 import Header from "@/shared/components/composite/Header";
-
+import Footer from "@/shared/components/composite/Footer";
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-manrope",
@@ -20,6 +20,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col font-sans">
         <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );
