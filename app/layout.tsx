@@ -3,6 +3,7 @@ import { Manrope } from "next/font/google";
 import "./globals.css";
 import Header from "@/shared/components/composite/Header";
 import Footer from "@/shared/components/composite/Footer";
+import QueryProvider from "../shared/providers/QueryProvider";
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-manrope",
@@ -18,9 +19,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${manrope.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col font-sans">
-        <Header />
-        {children}
-        <Footer />
+        <QueryProvider>
+          <Header />
+          {children}
+          <Footer />
+        </QueryProvider>
       </body>
     </html>
   );
