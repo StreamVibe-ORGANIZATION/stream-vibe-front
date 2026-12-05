@@ -26,12 +26,14 @@ const Header = () => {
 
         <Navbar />
 
-        <HeaderActions />
+        <div className="flex shrink-0 items-center gap-3">
+          <HeaderActions />
 
-        <MenuButton
-          isOpen={isOpen}
-          onClick={() => setIsOpen((prev) => !prev)}
-        />
+          <MenuButton
+            isOpen={isOpen}
+            onClick={() => setIsOpen((prev) => !prev)}
+          />
+        </div>
       </div>
 
       {isOpen && <MobileMenu onClose={() => setIsOpen(false)} />}
