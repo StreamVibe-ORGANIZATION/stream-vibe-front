@@ -11,7 +11,7 @@ const MobileMenu = ({ onClose }: MobileMenuProps) => {
   return (
     <nav
       aria-label="Mobile navigation"
-      className="absolute top-full left-4 right-4 z-50 rounded-lg border-3 border-[#262626] bg-[#0F0F0F] p-2 lg:hidden"
+      className="absolute top-full left-4 right-4 z-50 rounded-lg border-3 border-[#262626] bg-[#0F0F0F] p-2 sm:left-6 sm:right-6 md:left-8 md:right-8 lg:hidden"
     >
       <ul className="flex flex-col gap-2">
         {navigation.map((item) => (

@@ -14,13 +14,13 @@ const PlanCard = ({
   const price = billing === "yearly" ? monthlyPrice * 12 : monthlyPrice;
 
   return (
-    <article className="group flex w-full flex-col gap-7.5 rounded-[10px] bg-[#1A1A1A] p-6 ring-1 ring-inset ring-[#262626] transition-shadow duration-300 ease-in-out hover:ring-[#E50000] xl:min-w-0 xl:flex-1 xl:gap-10 xl:p-10 min-[1920px]:gap-12.5 min-[1920px]:rounded-xl min-[1920px]:p-12.5">
-      <div className="flex flex-col gap-2.5 xl:grow xl:gap-3 min-[1920px]:gap-4.5">
+    <article className="group flex w-full min-w-0 flex-col gap-7.5 rounded-[10px] bg-[#1A1A1A] p-5 ring-1 ring-inset ring-[#262626] transition-shadow duration-300 ease-in-out hover:ring-[#E50000] min-[375px]:p-6 md:last:col-span-2 lg:last:col-span-1 lg:gap-8 xl:gap-10 xl:p-8 min-[1440px]:p-10 min-[1920px]:gap-12.5 min-[1920px]:rounded-xl min-[1920px]:p-12.5">
+      <div className="flex grow flex-col gap-2.5 xl:gap-3 min-[1920px]:gap-4.5">
         <h3 className="text-lg font-bold leading-normal text-white transition-colors duration-300 group-hover:text-[#E50000] xl:text-xl min-[1920px]:text-2xl">
           {name}
         </h3>
 
-        <p className="text-sm font-normal leading-normal text-[#999999] xl:text-base min-[1920px]:text-lg">
+        <p className="text-sm font-normal leading-normal text-[#999999] md:text-base min-[1920px]:text-lg">
           {description}
         </p>
       </div>
@@ -35,7 +35,7 @@ const PlanCard = ({
         </span>
       </div>
 
-      <div className="flex gap-3 xl:mt-auto min-[1920px]:gap-5">
+      <div className="mt-auto grid grid-cols-1 gap-3 min-[375px]:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 min-[1920px]:gap-5">
         <PlanButton text="Start Free Trial" variant="secondary" />
         <PlanButton text="Choose Plan" variant="primary" />
       </div>
