@@ -12,7 +12,7 @@ const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="relative z-50 mx-auto h-25.5 w-full max-w-480 bg-transparent px-4 pt-10 pb-3.5 sm:px-6 md:px-8 lg:h-24.5 lg:px-10 lg:py-6 xl:px-20 min-[1920px]:h-30 min-[1920px]:px-40.5 min-[1920px]:py-7.5">
+    <header className="sticky top-0 z-50 mx-auto h-25.5 w-full max-w-480 bg-transparent px-4 pt-10 pb-3.5 sm:px-6 md:px-8 lg:h-24.5 lg:px-10 lg:py-6 xl:px-20 min-[1920px]:h-30 min-[1920px]:px-40.5 min-[1920px]:py-7.5">
       <div className="flex items-center justify-between gap-4 lg:h-full">
         <Link href="/" className="shrink-0">
           <Image
