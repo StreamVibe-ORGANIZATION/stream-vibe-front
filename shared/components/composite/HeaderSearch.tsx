@@ -50,7 +50,7 @@ const HeaderSearch = () => {
           label="Search"
           width={26}
           height={26}
-          className="size-4.5 min-[1920px]:size-6.375"
+          className="size-4.5 min-[1920px]:size-6.375 cursor-pointer"
           onClick={() => setIsOpen(true)}
           isExpanded={isOpen}
         />

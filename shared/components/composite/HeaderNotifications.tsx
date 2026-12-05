@@ -44,7 +44,7 @@ const HeaderNotifications = () => {
         label="Notifications"
         width={24}
         height={26}
-        className="h-4.5 w-auto min-[1920px]:h-6.375"
+        className="h-4.5 w-auto min-[1920px]:h-6.375 cursor-pointer"
         onClick={() => setIsOpen((prev) => !prev)}
         isExpanded={isOpen}
       />
