@@ -1,9 +1,6 @@
-import type { Movie } from "../types/movie";
+import type { Movie } from "@/shared/types/movie";
+import { categories } from "@/shared/constants/categories";
 
 export const getMovies = async (): Promise<Movie[]> => {
-  return [
-    { id: 1, title: "Batman" },
-    { id: 2, title: "Interstellar" },
-    { id: 3, title: "Avengers" },
-  ];
+  return categories.flatMap((category) => category.movies);
 };
