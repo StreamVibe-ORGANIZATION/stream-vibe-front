@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState, useEffect } from "react";
-import type { Movie } from "../../../landing/constants/categories";
+import type { Movie } from "@/shared/types/movie";
 import MovieCard from "../primitive/MovieCard";
 import CarouselControls from "../primitive/CarouselControls";
 
@@ -121,7 +121,7 @@ const MovieCarousel = ({ title, movies }: MovieCarouselProps) => {
       <div
         ref={scrollRef}
         onScroll={checkScroll}
-        className="flex gap-4 overflow-x-auto [scrollbar-width:none] xl:gap-5 2xl:gap-7.5"
+        className="flex gap-4 overflow-x-auto scrollbar-none xl:gap-5 2xl:gap-7.5"
       >
         {movies.map((movie) => (
           <MovieCard key={movie.id} {...movie} />

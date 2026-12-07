@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { Movie } from "../../../landing/constants/categories";
+import type { Movie } from "@/shared/types/movie";
 
 const MovieCard = ({ title, poster, duration, views, rating }: Movie) => {
   return (

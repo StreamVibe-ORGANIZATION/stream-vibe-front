@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Manrope } from "next/font/google";
+import { Manrope, Noto_Sans_Georgian } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -13,6 +13,12 @@ import QueryProvider from "@/shared/providers/QueryProvider";
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-manrope",
+  display: "swap",
+});
+
+const notoSansGeorgian = Noto_Sans_Georgian({
+  subsets: ["georgian"],
+  variable: "--font-georgian",
   display: "swap",
 });
 
@@ -38,7 +44,10 @@ export default async function RootLayout({
   setRequestLocale(locale);
 
   return (
-    <html lang={locale} className={`${manrope.variable} h-full antialiased`}>
+    <html
+      lang={locale}
+      className={`${manrope.variable} ${notoSansGeorgian.variable} h-full antialiased`}
+    >
       <body className="min-h-full flex flex-col font-sans">
         <NextIntlClientProvider>
           <QueryProvider>

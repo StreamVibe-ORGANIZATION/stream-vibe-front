@@ -1,19 +1,4 @@
-export interface Movie {
-  id: number;
-  title: string;
-  poster: string;
-  duration: string;
-  views: number;
-  rating: number;
-}
-
-export interface Category {
-  id: number;
-  name: string;
-  slug: string;
-  images: string[];
-  movies: Movie[];
-}
+import type { Category } from "@/shared/types/category";
 
 export const categories: Category[] = [
   {

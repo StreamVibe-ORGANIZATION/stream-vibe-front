@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
-import type { Category } from "../../constants/categories";
+import type { Category } from "@/shared/types/category";
 
 const CategoryCard = ({ images, slug }: Category) => {
   const t = useTranslations("Categories");
@@ -11,7 +11,7 @@ const CategoryCard = ({ images, slug }: Category) => {
       href={`/movies-shows/${slug}`}
       className="group w-[calc((100%-16px)/2)] min-w-0 shrink-0 overflow-hidden rounded-[10px] bg-[#1A1A1A] p-3 ring-1 ring-inset ring-[#262626] transition-shadow duration-300 hover:ring-[#E50000] min-[375px]:p-5 md:w-[calc((100%-40px)/3)] lg:w-[calc((100%-60px)/4)] xl:p-6 min-[1920px]:w-[calc((100%-90px)/4)] min-[1920px]:rounded-xl min-[1920px]:p-7.5"
     >
-      <div className="relative grid aspect-[138/140] grid-cols-2 grid-rows-2 gap-1.25 overflow-hidden xl:aspect-[191.8/210] min-[1920px]:aspect-[235.4/252]">
+      <div className="relative grid aspect-138/140grid-cols-2 grid-rows-2 gap-1.25 overflow-hidden xl:aspect-[191.8/210] min-[1920px]:aspect-[235.4/252]">
         {images.map((image) => (
           <Image
             key={image}

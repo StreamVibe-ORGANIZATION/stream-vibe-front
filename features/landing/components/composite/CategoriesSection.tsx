@@ -4,7 +4,7 @@ import { useRef, useState, useEffect } from "react";
 import { useTranslations } from "next-intl";
 import CategoryCard from "../primitive/CategoryCard";
 import CategoryNavigation from "../primitive/CategoryNavigation";
-import { categories } from "../../constants/categories";
+import { categories } from "../../../../shared/constants/categories";
 
 const CategoriesSection = () => {
   const t = useTranslations("Categories");

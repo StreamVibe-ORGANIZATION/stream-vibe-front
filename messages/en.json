@@ -93,5 +93,20 @@
     "terms": "Terms of Use",
     "privacy": "Privacy Policy",
     "cookies": "Cookie Policy"
+  },
+  "MovieHero": {
+    "title": "Avengers : Endgame",
+    "playNow": "Play Now",
+    "add": "Add to watchlist",
+    "like": "Like movie",
+    "sound": "Toggle sound"
+  },
+  "MovieHero": {
+    "title": "Avengers : Endgame",
+    "description": "The remaining Avengers reunite with their allies to reverse the damage caused by Thanos and restore the universe.",
+    "playNow": "Play Now",
+    "add": "Add to watchlist",
+    "like": "Like movie",
+    "sound": "Toggle sound"
   }
 }
