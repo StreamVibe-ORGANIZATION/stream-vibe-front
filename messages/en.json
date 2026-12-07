@@ -22,14 +22,12 @@
     "emptyTitle": "No new notifications",
     "emptyDescription": "You're all caught up. New notifications will appear here."
   },
-
   "Hero": {
     "title": "The Best Streaming Experience",
     "description": "StreamVibe is the best streaming experience for watching your favorite movies and shows on demand, anytime, anywhere.",
     "extendedDescription": "With StreamVibe, you can enjoy a wide variety of content, including the latest blockbusters, classic movies, popular TV shows, and more. You can also create your own watchlists, so you can easily find the content you want to watch.",
     "watchButton": "Start Watching Now"
   },
-
   "Categories": {
     "title": "Explore our wide variety of categories",
     "description": "Whether you're looking for a comedy to make you laugh, a drama to make you think, or a documentary to learn something new",
@@ -95,18 +93,22 @@
     "cookies": "Cookie Policy"
   },
   "MovieHero": {
-    "title": "Avengers : Endgame",
-    "playNow": "Play Now",
-    "add": "Add to watchlist",
-    "like": "Like movie",
-    "sound": "Toggle sound"
-  },
-  "MovieHero": {
-    "title": "Avengers : Endgame",
+    "title": "Avengers: Endgame",
     "description": "The remaining Avengers reunite with their allies to reverse the damage caused by Thanos and restore the universe.",
+    "inceptionTitle": "Inception",
+    "inceptionDescription": "A skilled thief enters the world of dreams, where the boundaries between imagination and reality begin to disappear.",
+    "interstellarTitle": "Interstellar",
+    "interstellarDescription": "A team of explorers travels beyond our galaxy in search of a new home and a future for humanity.",
+    "darkKnightTitle": "The Dark Knight",
+    "darkKnightDescription": "Batman faces his greatest challenge when the Joker threatens to plunge Gotham City into chaos.",
+    "sopranosTitle": "The Sopranos",
+    "sopranosDescription": "Tony Soprano struggles to balance his family life, personal challenges, and responsibilities within the criminal underworld.",
     "playNow": "Play Now",
     "add": "Add to watchlist",
-    "like": "Like movie",
-    "sound": "Toggle sound"
+    "like": "Like",
+    "sound": "Toggle sound",
+    "previous": "Previous slide",
+    "next": "Next slide",
+    "goToSlide": "Go to slide {number}"
   }
 }

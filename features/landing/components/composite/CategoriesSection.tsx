@@ -105,7 +105,7 @@ const CategoriesSection = () => {
       <div
         ref={scrollRef}
         onScroll={checkScroll}
-        className="mt-10 flex w-full min-w-0 gap-4 overflow-x-auto [scrollbar-width:none] md:mt-12 md:gap-5 xl:mt-15 min-[120rem]:mt-20 min-[120rem]:gap-7.5"
+        className="mt-10 flex w-full min-w-0 gap-4 overflow-x-auto scrollbar-none md:mt-12 md:gap-5 xl:mt-15 min-[120rem]:mt-20 min-[120rem]:gap-7.5"
       >
         {categories.map((category) => (
           <CategoryCard key={category.id} {...category} />
