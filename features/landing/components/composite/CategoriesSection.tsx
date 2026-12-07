@@ -80,7 +80,7 @@ const CategoriesSection = () => {
   };
 
   return (
-    <section className="mx-auto mt-25 w-full max-w-480 px-4 sm:px-6 md:mt-28 md:px-8 lg:mt-30 lg:px-10 xl:mt-37.5 xl:px-20 min-[1920px]:mt-50 min-[1920px]:px-40.5">
+    <section className="mx-auto mt-25 w-full min-w-0 max-w-480 px-4 sm:px-6 md:mt-28 md:px-8 lg:mt-30 lg:px-10 xl:mt-37.5 xl:px-20 min-[120rem]:mt-50 min-[120rem]:px-40.75">
       <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10 xl:gap-20 min-[1920px]:gap-25">
         <div className="flex min-w-0 flex-col gap-2 md:gap-2.5 xl:max-w-248.5 min-[1920px]:max-w-310 min-[1920px]:gap-3.5">
           <h2 className="text-xl font-bold leading-normal text-white min-[375px]:text-2xl md:text-[26px] xl:text-[28px] min-[1920px]:text-[38px]">
@@ -105,7 +105,7 @@ const CategoriesSection = () => {
       <div
         ref={scrollRef}
         onScroll={checkScroll}
-        className="mt-10 flex gap-4 overflow-x-auto [scrollbar-width:none] md:mt-12 md:gap-5 xl:mt-15 min-[1920px]:mt-20 min-[1920px]:gap-7.5"
+        className="mt-10 flex w-full min-w-0 gap-4 overflow-x-auto [scrollbar-width:none] md:mt-12 md:gap-5 xl:mt-15 min-[120rem]:mt-20 min-[120rem]:gap-7.5"
       >
         {categories.map((category) => (
           <CategoryCard key={category.id} {...category} />
