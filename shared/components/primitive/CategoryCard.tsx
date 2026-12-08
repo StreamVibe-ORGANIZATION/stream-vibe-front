@@ -32,9 +32,9 @@ const CategoryCard = ({
       <div
         className={`relative grid grid-cols-2 grid-rows-2 gap-1.25 overflow-hidden ${
           variant === "genres"
-            ? "h-35 w-full md:h-auto md:aspect-138/140"
-            : "aspect-138/140"
-        } xl:aspect-[191.8/210] min-[120rem]:aspect-[235.4/252]`}
+            ? "h-35 w-full md:h-auto md:aspect-138/140 xl:aspect-176/187"
+            : "aspect-138/140 xl:aspect-191.8/210"
+        } min-[120rem]:aspect-235.4/252`}
       >
         {images.map((image) => (
           <Image

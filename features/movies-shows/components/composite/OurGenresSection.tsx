@@ -6,7 +6,7 @@ const OurGenresSection = () => {
   const t = useTranslations("Categories");
 
   return (
-    <section className="mt-12.5">
+    <section>
       <CategoryCarousel
         title={t("genresTitle")}
         categories={categories}

@@ -104,7 +104,7 @@ const CategoryCarousel = ({
         ref={emblaRef}
         className={`w-full min-w-0 overflow-hidden ${
           variant === "genres"
-            ? "mt-5"
+            ? "mt-5 xl:mt-10 min-[120rem]:mt-12.5"
             : "mt-10 md:mt-12 xl:mt-15 min-[120rem]:mt-20"
         }`}
       >
