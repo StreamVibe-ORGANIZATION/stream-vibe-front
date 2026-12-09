@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { categories } from "../../../landing/constants/categories";
+import { categories } from "../../../../shared/constants/categories";
 
 interface GenreNavigationProps {
   activeGenre: string;
@@ -7,7 +7,7 @@ interface GenreNavigationProps {
 
 const GenreNavigation = ({ activeGenre }: GenreNavigationProps) => {
   return (
-    <nav className="flex gap-2.5 overflow-x-auto rounded-xl border border-[#262626] bg-[#0F0F0F] p-3 [scrollbar-width:none] xl:gap-4 xl:p-4 2xl:gap-5 2xl:p-5">
+    <nav className="flex gap-2.5 overflow-x-auto rounded-xl border border-[#262626] bg-[#0F0F0F] p-3 scrollbar-none xl:gap-4 xl:p-4 2xl:gap-5 2xl:p-5">
       {categories.map((category) => {
         const isActive = activeGenre === category.slug;
 

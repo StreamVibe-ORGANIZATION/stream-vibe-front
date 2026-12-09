@@ -1,4 +1,4 @@
-import type { Category } from "../../../landing/constants/categories";
+import type { Category } from "@/shared/types/category";
 import GenreNavigation from "../primitive/GenreNavigation";
 import MovieCarousel from "./MovieCarousel";
 
