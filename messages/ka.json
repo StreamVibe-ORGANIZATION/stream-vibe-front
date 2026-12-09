@@ -39,7 +39,8 @@
     "previous": "წინა კატეგორიები",
     "next": "შემდეგი კატეგორიები",
     "scrollPosition": "გადასვლა {position} პოზიციაზე",
-    "genresTitle": "ჩვენი ჟანრები"
+    "genresTitle": "ჩვენი ჟანრები",
+    "popularTop10Title": "პოპულარული ტოპ 10 ჟანრებში"
   },
   "Pricing": {
     "title": "აირჩიე შენთვის შესაფერისი გეგმა",

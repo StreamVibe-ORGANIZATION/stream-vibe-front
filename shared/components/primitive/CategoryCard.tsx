@@ -40,7 +40,7 @@ const CategoryCard = ({
           <Image
             key={image}
             src={`/images/landing/categories/${image}`}
-            alt=""
+            alt="image"
             width={115}
             height={124}
             className="h-full min-h-0 w-full min-w-0 rounded-md object-cover min-[120rem]:rounded-[10px]"
