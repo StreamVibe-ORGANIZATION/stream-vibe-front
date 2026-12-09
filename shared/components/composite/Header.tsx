@@ -8,7 +8,7 @@ import LanguageSwitcher from "../primitive/LanguageSwitcher";
 import MobileMenu from "./MobileMenu";
 import Navbar from "./Navbar";
 import HeaderActions from "./HeaderActions";
-
+import { AnimatePresence } from "motion/react";
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -30,7 +30,13 @@ const Header = () => {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 mx-auto h-25.5 w-full max-w-480 bg-transparent px-4 pt-10 pb-3.5 sm:px-6 md:px-8 lg:h-24.5 lg:px-10 lg:py-6 xl:px-20 min-[120rem]:h-30 min-[120rem]:px-40.75 min-[120rem]:py-7.5">
+    <header
+      className={`sticky top-0 z-50 mx-auto h-25.5 w-full max-w-480 px-4 pt-10 pb-3.5 transition-[background-color,box-shadow] duration-300 ease-in-out sm:px-6 md:px-8 lg:h-24.5 lg:px-10 lg:py-6 xl:px-20 min-[120rem]:h-30 min-[120rem]:px-40.75 min-[120rem]:py-7.5 ${
+        isScrolled
+          ? "bg-[#141414]/95 shadow-lg shadow-black/20"
+          : "bg-transparent shadow-none"
+      }`}
+    >
       <div className="flex items-center justify-between gap-2 sm:gap-3 lg:h-full lg:gap-4">
         <Link href="/" className="shrink-0">
           <Image
@@ -42,16 +48,7 @@ const Header = () => {
           />
         </Link>
 
-        <div
-          inert={isScrolled}
-          className={`hidden transition-all duration-300 ease-in-out lg:block ${
-            isScrolled
-              ? "pointer-events-none -translate-y-4 opacity-0"
-              : "translate-y-0 opacity-100"
-          }`}
-        >
-          <Navbar />
-        </div>
+        <Navbar />
 
         <div className="flex shrink-0 items-center gap-2 sm:gap-3">
           <LanguageSwitcher />
@@ -65,7 +62,11 @@ const Header = () => {
         </div>
       </div>
 
-      {isOpen && <MobileMenu onClose={() => setIsOpen(false)} />}
+      <AnimatePresence>
+        {isOpen && (
+          <MobileMenu key="mobile-menu" onClose={() => setIsOpen(false)} />
+        )}
+      </AnimatePresence>
     </header>
   );
 };

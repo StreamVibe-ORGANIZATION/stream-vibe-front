@@ -38,7 +38,8 @@
     "horror": "Horror",
     "previous": "Previous categories",
     "next": "Next categories",
-    "scrollPosition": "Scroll to position {position}"
+    "scrollPosition": "Scroll to position {position}",
+    "genresTitle": "Our Genres"
   },
   "Pricing": {
     "title": "Choose the plan that's right for you",
@@ -110,5 +111,9 @@
     "previous": "Previous slide",
     "next": "Next slide",
     "goToSlide": "Go to slide {number}"
+  },
+  "MediaTabs": {
+    "movies": "Movies",
+    "shows": "Shows"
   }
 }

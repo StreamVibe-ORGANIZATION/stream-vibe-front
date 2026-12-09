@@ -38,7 +38,8 @@
     "horror": "საშინელებათა",
     "previous": "წინა კატეგორიები",
     "next": "შემდეგი კატეგორიები",
-    "scrollPosition": "გადასვლა {position} პოზიციაზე"
+    "scrollPosition": "გადასვლა {position} პოზიციაზე",
+    "genresTitle": "ჩვენი ჟანრები"
   },
   "Pricing": {
     "title": "აირჩიე შენთვის შესაფერისი გეგმა",
@@ -110,5 +111,9 @@
     "previous": "წინა სლაიდი",
     "next": "შემდეგი სლაიდი",
     "goToSlide": "{number}-ე სლაიდზე გადასვლა"
+  },
+  "MediaTabs": {
+    "movies": "ფილმები",
+    "shows": "სერიალები"
   }
 }
