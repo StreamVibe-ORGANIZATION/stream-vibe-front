@@ -6,11 +6,11 @@ const PopularTop10Section = () => {
   const t = useTranslations("Categories");
 
   return (
-    <section>
+    <section className="mt-[50px]">
       <CategoryCarousel
         title={t("popularTop10Title")}
         categories={categories}
-        variant="genres"
+        variant="popular"
       />
     </section>
   );
