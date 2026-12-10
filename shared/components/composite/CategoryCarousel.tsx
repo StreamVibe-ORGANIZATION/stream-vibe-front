@@ -10,7 +10,7 @@ interface CategoryCarouselProps {
   title: string;
   description?: string;
   categories: Category[];
-  variant?: "landing" | "genres";
+  variant?: "landing" | "genres" | "popular";
 }
 
 const CategoryCarousel = ({
@@ -75,6 +75,13 @@ const CategoryCarousel = ({
     emblaApi.scrollTo(Math.round((index / 3) * lastIndex));
   };
 
+  const carouselMargin =
+    variant === "genres"
+      ? "mt-5 xl:mt-10 min-[120rem]:mt-12.5"
+      : variant === "popular"
+        ? "mt-10 md:mt-12 xl:mt-10 min-[120rem]:mt-15"
+        : "mt-10 md:mt-12 xl:mt-15 min-[120rem]:mt-20";
+
   return (
     <>
       <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-10 xl:gap-20 min-[120rem]:gap-25">
@@ -102,15 +109,11 @@ const CategoryCarousel = ({
 
       <div
         ref={emblaRef}
-        className={`w-full min-w-0 overflow-hidden ${
-          variant === "genres"
-            ? "mt-5 xl:mt-10 min-[120rem]:mt-12.5"
-            : "mt-10 md:mt-12 xl:mt-15 min-[120rem]:mt-20"
-        }`}
+        className={`w-full min-w-0 overflow-hidden ${carouselMargin}`}
       >
         <div className="flex touch-pan-y touch-pinch-zoom gap-4 md:gap-5 min-[120rem]:gap-7.5">
           {categories.map((category) => (
-            <CategoryCard key={category.id} {...category} />
+            <CategoryCard key={category.id} {...category} variant={variant} />
           ))}
         </div>
       </div>

@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { featuredMovies } from "../constants/featuredMovies";
 import MovieHeroActions from "../primitive/MovieHeroActions";
 import HeroCarouselControls from "../primitive/HeroCarouselControls";
+import Image from "next/image";
 
 const MovieHero = () => {
   const t = useTranslations("MovieHero");
@@ -77,10 +78,11 @@ const MovieHero = () => {
 
             <source media="(min-width: 48rem)" srcSet={movie.laptopImage} />
 
-            <img
+            <Image
               src={movie.mobileImage}
               alt=""
-              className="absolute inset-0 h-full w-full object-cover object-center min-[120rem]:object-top"
+              fill
+              className="object-cover object-center min-[120rem]:object-top"
             />
           </picture>
 
