@@ -116,5 +116,8 @@
   "MediaTabs": {
     "movies": "Movies",
     "shows": "Shows"
+  },
+  "TrendingNow": {
+    "title": "Trending Now"
   }
 }
