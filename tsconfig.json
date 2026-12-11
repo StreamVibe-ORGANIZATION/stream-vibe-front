@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "features/movies-shows/types"  ],
   "exclude": ["node_modules"]
 }
