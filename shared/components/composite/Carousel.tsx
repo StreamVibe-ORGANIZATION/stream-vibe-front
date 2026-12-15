@@ -11,6 +11,7 @@ interface CarouselProps {
   children: ReactNode;
   contentClassName?: string;
   indicatorClassName?: string;
+  trackClassName?: string;
 }
 
 const Carousel = ({
@@ -19,6 +20,7 @@ const Carousel = ({
   children,
   contentClassName = "mt-5 xl:mt-10 min-[120rem]:mt-12.5",
   indicatorClassName = "mt-6",
+  trackClassName = "gap-4 md:gap-5 min-[120rem]:gap-7.5",
 }: CarouselProps) => {
   const [emblaRef, emblaApi] = useEmblaCarousel({
     align: "start",
@@ -107,7 +109,7 @@ const Carousel = ({
         ref={emblaRef}
         className={`w-full min-w-0 overflow-hidden ${contentClassName}`}
       >
-        <div className="flex touch-pan-y touch-pinch-zoom gap-4 md:gap-5 min-[120rem]:gap-7.5">
+        <div className={`flex touch-pan-y touch-pinch-zoom ${trackClassName}`}>
           {children}
         </div>
       </div>
