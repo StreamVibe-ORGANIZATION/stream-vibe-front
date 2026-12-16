@@ -39,7 +39,8 @@
     "previous": "Previous categories",
     "next": "Next categories",
     "scrollPosition": "Scroll to position {position}",
-    "genresTitle": "Our Genres"
+    "genresTitle": "Our Genres",
+    "popularTop10Title": "Popular Top 10 In Genres"
   },
   "Pricing": {
     "title": "Choose the plan that's right for you",
@@ -115,5 +116,15 @@
   "MediaTabs": {
     "movies": "Movies",
     "shows": "Shows"
+  },
+  "TrendingNow": {
+    "title": "Trending Now"
+  },
+  "NewReleases": {
+    "title": "New Releases",
+    "releasedAt": "Released at {date}"
+  },
+  "MustWatchMovies": {
+    "title": "Must - Watch Movies"
   }
 }

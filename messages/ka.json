@@ -39,7 +39,8 @@
     "previous": "წინა კატეგორიები",
     "next": "შემდეგი კატეგორიები",
     "scrollPosition": "გადასვლა {position} პოზიციაზე",
-    "genresTitle": "ჩვენი ჟანრები"
+    "genresTitle": "ჩვენი ჟანრები",
+    "popularTop10Title": "პოპულარული ტოპ 10 ჟანრებში"
   },
   "Pricing": {
     "title": "აირჩიე შენთვის შესაფერისი გეგმა",
@@ -115,5 +116,15 @@
   "MediaTabs": {
     "movies": "ფილმები",
     "shows": "სერიალები"
+  },
+  "TrendingNow": {
+    "title": "ამჟამად პოპულარული"
+  },
+  "NewReleases": {
+    "title": "ახალი ფილმები",
+    "releasedAt": "გამოვიდა {date}"
+  },
+  "MustWatchMovies": {
+    "title": "აუცილებლად სანახავი ფილმები"
   }
 }

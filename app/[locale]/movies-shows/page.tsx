@@ -2,7 +2,10 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 import MovieHero from "@/features/movies-shows/components/composite/MovieHero";
 import MediaTabs from "@/features/movies-shows/components/primitive/MediaTabs";
 import OurGenresSection from "@/features/movies-shows/components/composite/OurGenresSection";
-
+import PopularTop10Section from "@/features/movies-shows/components/composite/PopularTop10Section";
+import TrendingNowSection from "@/features/movies-shows/components/composite/TrendingNowSection";
+import NewReleasesSection from "@/features/movies-shows/components/composite/NewReleasesSection";
+import MustWatchMoviesSection from "@/features/movies-shows/components/composite/MustWatchMoviesSection";
 interface MoviesShowsPageProps {
   params: Promise<{
     locale: string;
@@ -28,6 +31,10 @@ const MoviesShowsPage = async ({ params }: MoviesShowsPageProps) => {
         </span>
 
         <OurGenresSection />
+        <PopularTop10Section />
+        <TrendingNowSection />
+        <NewReleasesSection />
+        <MustWatchMoviesSection />
       </div>
     </main>
   );
