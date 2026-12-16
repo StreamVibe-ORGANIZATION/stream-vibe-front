@@ -14,7 +14,7 @@ const TrendingMovieCard = ({
   views,
 }: TrendingMovieCardProps) => {
   return (
-    <article className="flex w-[181.6px] shrink-0 flex-col gap-3 rounded-[10px] bg-[#1A1A1A] p-3 ring-1 ring-inset ring-[#262626] md:w-50 lg:w-54 lg:gap-4 lg:p-4 xl:w-56 min-[120rem]:w-[283.6px] min-[120rem]:gap-5 min-[120rem]:rounded-xl min-[120rem]:p-5">
+    <article className="flex w-[181.6px] min-w-0 shrink-0 flex-col gap-3 rounded-[10px] bg-[#1A1A1A] p-3 ring-1 ring-inset ring-[#262626] md:w-50 lg:w-54 lg:gap-4 lg:p-4 xl:w-[calc((100%-80px)/5)] min-[120rem]:gap-5 min-[120rem]:rounded-xl min-[120rem]:p-5">
       <Image
         src={poster}
         alt={title}

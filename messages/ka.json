@@ -119,5 +119,9 @@
   },
   "TrendingNow": {
     "title": "ამჟამად პოპულარული"
+  },
+  "NewReleases": {
+    "title": "ახალი ფილმები",
+    "releasedAt": "გამოვიდა {date}"
   }
 }
