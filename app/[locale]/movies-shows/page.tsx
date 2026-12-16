@@ -5,6 +5,7 @@ import OurGenresSection from "@/features/movies-shows/components/composite/OurGe
 import PopularTop10Section from "@/features/movies-shows/components/composite/PopularTop10Section";
 import TrendingNowSection from "@/features/movies-shows/components/composite/TrendingNowSection";
 import NewReleasesSection from "@/features/movies-shows/components/composite/NewReleasesSection";
+import MustWatchMoviesSection from "@/features/movies-shows/components/composite/MustWatchMoviesSection";
 interface MoviesShowsPageProps {
   params: Promise<{
     locale: string;
@@ -33,6 +34,7 @@ const MoviesShowsPage = async ({ params }: MoviesShowsPageProps) => {
         <PopularTop10Section />
         <TrendingNowSection />
         <NewReleasesSection />
+        <MustWatchMoviesSection />
       </div>
     </main>
   );

@@ -123,5 +123,8 @@
   "NewReleases": {
     "title": "New Releases",
     "releasedAt": "Released at {date}"
+  },
+  "MustWatchMovies": {
+    "title": "Must - Watch Movies"
   }
 }
