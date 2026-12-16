@@ -16,7 +16,7 @@ const MustWatchMovieCard = ({
   reviews,
 }: MustWatchMovieCardProps) => {
   return (
-    <article className="flex w-[231px] min-w-0 shrink-0 flex-col gap-3 rounded-[10px] bg-[#1A1A1A] p-3 ring-1 ring-inset ring-[#262626] md:w-[260px] lg:gap-4 lg:p-4 xl:w-[285px] min-[120rem]:w-[359.5px] min-[120rem]:gap-5 min-[120rem]:rounded-xl min-[120rem]:p-5">
+    <article className="flex w-[231px] min-w-0 shrink-0 flex-col gap-3 rounded-[10px] bg-[#1A1A1A] p-3 ring-1 ring-inset ring-[#262626] md:w-[260px] lg:gap-4 lg:p-4 xl:w-[calc((100%-60px)/4)] min-[120rem]:gap-5 min-[120rem]:rounded-xl min-[120rem]:p-5">
       <Image
         src={poster}
         alt={title}
